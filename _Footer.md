@@ -1,1 +1,1 @@
-HADatAc.org 2020 Copyright
+Copyright (c) 2019, [HADatAc.org](http://hadatac.org)
