@@ -22,8 +22,8 @@
     3.3. [DPL Update]    
     3.4. [SSD Update]   
     3.5. [SDD Update](./3.5.-SDD-Update)   
-4. [Data Governance](./7.-Data-Governance)  
-    4.1. [Access Network](./7.1.-Access-Network)  
-    4.2. [User Status, Categories and Access Permissions](./7.2.-User-Status,-Categories-and-Access-Permissions)  
-    4.3. [Data and Metadata Privacy](./7.3.-Data-and-Metadata-Privacy)  
+4. [Data Governance](./4.-Data-Governance)  
+    4.1. [Access Network](./4.1.-Access-Network)  
+    4.2. [User Status, Categories and Access Permissions](./4.2.-User-Status,-Categories-and-Access-Permissions)  
+    4.3. [Data and Metadata Privacy](./4.3.-Data-and-Metadata-Privacy)  
 5. [Glossary](./5.-Glossary)
