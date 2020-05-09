@@ -16,7 +16,7 @@
     2.1. [Software Configuration](./2.1.-Software-Configuration)  
     2.2. [Knowledge Graph Bootstrap](./2.2.-Knowledge-Graph-Bootstrap)    
     2.3. [Config Verification](./2.3.-Config-Verification)  
-3. [Content Evolution](./6.-Content-Evolution)  
+3. [Content Evolution](./3.-Content-Evolution)  
     3.1. [Namespace List Update](./6.1.-Namespace-List-Update)   
     3.2. [Ontology Update](./6.2.-Ontology-Update)     
     3.3. [DPL Update]    
