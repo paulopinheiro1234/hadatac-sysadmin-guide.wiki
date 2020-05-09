@@ -17,13 +17,13 @@
     2.2. [Knowledge Graph Bootstrap](./2.2.-Knowledge-Graph-Bootstrap)    
     2.3. [Config Verification](./2.3.-Config-Verification)  
 3. [Content Evolution](./3.-Content-Evolution)  
-    3.1. [Namespace List Update](./6.1.-Namespace-List-Update)   
-    3.2. [Ontology Update](./6.2.-Ontology-Update)     
+    3.1. [Namespace List Update](./3.1.-Namespace-List-Update)   
+    3.2. [Ontology Update](./3.2.-Ontology-Update)     
     3.3. [DPL Update]    
     3.4. [SSD Update]   
-    3.5. [SDD Update](./6.5.-SDD-Update)   
+    3.5. [SDD Update](./3.5.-SDD-Update)   
 4. [Data Governance](./7.-Data-Governance)  
     4.1. [Access Network](./7.1.-Access-Network)  
     4.2. [User Status, Categories and Access Permissions](./7.2.-User-Status,-Categories-and-Access-Permissions)  
     4.3. [Data and Metadata Privacy](./7.3.-Data-and-Metadata-Privacy)  
-5. [Glossary](./10.-Glossary)
+5. [Glossary](./5.-Glossary)
