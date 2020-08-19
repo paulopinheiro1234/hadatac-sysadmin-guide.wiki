@@ -2,12 +2,12 @@
 
 [System Administrator Guide](.)   
 
-1. [Development Installation](./HADatAc-User-Guide#1-installing-hadatac)  
+1. [Development Installation](./1.-Development-Installation)  
     1.1. [Linux Development](./1.2.-Installing-for-Linux-(Developer))  
     1.2. [MacOS](./1.3.-Installing-for-MacOS-(OSX))  
     1.3. [Linux with Docker](./1.5.-Deploying-with-Docker-(Development))  
     1.4. [Vagrant under Windows](./Installing-HADATAC-for-Windows-Using-Vagrant)   
-2. [Production Installation](.)  
+2. [Production Installation](./2.-Production-Installation)  
     2.1. [Linux](./1.1.-Installing-for-Linux-(Production))  
     2.2. [Linux with Docker](./1.4.-Deploying-with-Docker-(Production))  
     2.3. [Upgrading](./1.7.-Upgrading) 
