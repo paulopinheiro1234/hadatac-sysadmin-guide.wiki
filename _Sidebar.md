@@ -11,7 +11,7 @@
     2.1. [Linux](./1.1.-Installing-for-Linux-(Production))  
     2.2. [Linux with Docker](./1.4.-Deploying-with-Docker-(Production))  
     2.3. [Upgrading](./1.7.-Upgrading) 
-3. [Operation](.)    
+3. [Operation](./3.-Operation)    
     3.4. [Starting HADatAc](./Restarting-Hadatac-After-Install)   
     3.5. [Stopping HADatAc](.)   
 4. [Setting Up](./HADatAc-User-Guide#2-setting-up-hadatac)  
