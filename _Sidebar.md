@@ -1,6 +1,6 @@
 <img src="https://raw.githubusercontent.com/paulopinheiro1234/hadatac-screenshots/master/hadatac-logo.png" width="220">
 
-[System Administrator Guide](./hadatac-sysadmin-guide/wiki)   
+[System Administrator Guide](.)   
 
 1. [Installation](./HADatAc-User-Guide#1-installing-hadatac)  
     1.1. [Installing for Linux (Production)](./1.1.-Installing-for-Linux-(Production))  
