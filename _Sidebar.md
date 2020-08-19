@@ -12,7 +12,7 @@
     2.2. [Linux with Docker](./1.4.-Deploying-with-Docker-(Production))  
     2.3. [Upgrading](./1.7.-Upgrading) 
 3. [Operation](./3.-Operation)    
-    3.1. [Starting HADatAc](./3.4.-Starting-HADatAc)   
+    3.1. [Starting HADatAc](./3.1.-Starting-HADatAc)   
     3.2. [Stopping HADatAc](./3.2.-Stopping-HADatAc)   
 4. [Setting Up](./HADatAc-User-Guide#2-setting-up-hadatac)  
     4.1. [Software Configuration](./2.1.-Software-Configuration)  
