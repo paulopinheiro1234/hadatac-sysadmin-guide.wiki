@@ -10,7 +10,7 @@
 2. [Production Installation](./2.-Production-Installation)  
     2.1. [Linux Production](./2.1.-Linux-Production)  
     2.2. [Linux Production with Docker](./2.2.-Linux-Production-with-Docker)  
-    2.3. [Linux Production Upgrade](./2.3.-Linux-Upgrade) 
+    2.3. [Linux Production Upgrade](./2.3.-Linux-Production-Upgrade) 
 3. [Operation](./3.-Operation)    
     3.1. [Starting HADatAc](./3.1.-Starting-HADatAc)   
     3.2. [Stopping HADatAc](./3.2.-Stopping-HADatAc)   
